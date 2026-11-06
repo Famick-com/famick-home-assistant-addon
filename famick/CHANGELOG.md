@@ -6,6 +6,25 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0]
+
+### Changed
+
+- Rebuilds the add-on on the canonical image's first stable release (`1.0.0`).
+  It brings recipe import from a web page, recipe ratings, I Made This, cook
+  mode, purchase and stock units, and reminders in the Famick app without push
+  notifications. The full list is in the image's
+  [release notes](https://github.com/Famick-com/FamickHomeManagement/blob/image-v1.0.0/CHANGELOG.md).
+  No add-on source changed.
+- Take a backup of the add-on before updating. The server applies several
+  months of database migrations on its first start.
+- Vehicles move to the Equipment list as a *Vehicle* kind, keeping their
+  maintenance records, mileage and drivers.
+- Every user needs their own sign-in email. Home Assistant users each get their
+  own address, so this only affects users added by hand: if two share an email
+  that differs only by case, the server won't start until one is changed. The
+  add-on log names the addresses.
+
 ## [0.1.12]
 
 ### Changed
