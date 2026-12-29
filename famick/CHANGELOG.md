@@ -6,6 +6,29 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.1]
+
+### Changed
+
+- Rebuilds the add-on on the canonical image's `1.1.0` release: shared chores
+  with taking turns as an option, chore due times, the meal planner's week and
+  shopping, calendar editing on the web, guided work-calendar subscriptions and
+  TV sign-in. The full list is in the image's
+  [release notes](https://github.com/Famick-com/FamickHomeManagement/releases/tag/image-v1.1.0).
+  No add-on source changed.
+- Take a backup of the add-on before updating. The server applies its database
+  migrations on its first start.
+- Update the add-on before the Famick app 1.2.2: saving a chore shared between
+  members needs this server.
+- Calendar reminder emails are now off for members who never chose. Turn them
+  on in a member's notification settings.
+- Searches on Open Food Facts identify the server by its first administrator's
+  email address, unless the plugin's `contactEmail` setting gives another. On
+  the add-on that is usually your Home Assistant sign-in's `@ha-ingress.local`
+  address; set `contactEmail` to give Open Food Facts a real one.
+- The daily summary now arrives at 8 AM in the household's own time zone. On
+  the day you update, one summary or reminder may arrive twice.
+
 ## [0.2.0]
 
 ### Changed
